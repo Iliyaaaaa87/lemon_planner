@@ -1,5 +1,5 @@
 {
-  "appId": "com.lemon.planner.v2",
+  "appId": "com.lemon.planner.v1",
   "appName": "Lemon Planner",
   "webDir": "dist",
   "server": {
